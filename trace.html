@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Traceworks · CiP-DMD part trace</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong>Traceworks</strong><span>IND06</span><nav aria-label="Data views"><a href="index.html">SECOM &amp; manual import</a></nav><small>Offline experiment</small></div></header>
+<main class="parts">
+<div class="heading"><div><b>CiP-DMD &nbsp; / &nbsp; LEARNING FACTORY</b><h1>Cylinder part trace</h1></div>
+<label>Cylinder ID<select disabled id="cylinder"></select></label></div>
+<p class="warning"><b>Historical experiment with intentionally induced faults. No commercial production feed.</b>
+An ID match links metadata only. All QC flags come from the source and have not been independently verified. Raw signals are unavailable here. Source counts disagree. See coverage below. No material or furnace links, inferred units or proven causes.</p>
+<div class="actions" id="cases" hidden>
+<button data-part="300048">Source pressure flag</button><button data-part="300002">Empty rod process</button><button data-part="300001">Placeholders</button><button data-part="300137">Missing bottom</button><button data-part="300314">Missing rod</button><button data-part="300803">Missing assembly QC</button></div>
+<p role="status" id="notice">Local metadata unavailable. Run node prepare-cip.cjs with the three documented downloads, then reopen this file.</p>
+<div id="investigation"></div>
+<details id="audit"><summary>Coverage and provenance</summary><div id="counts"></div>
+<p>Jourdan, Biegel, Bretones Cassoli &amp; Metternich, CiP-DMD (2023), DOI 10.5281/zenodo.8420132. Three user-downloaded metadata files from the authors’ ownCloud. The article describes 847 cylinders. This extract contains 803 cylinder rows. The difference is unexplained. Dataset redistribution terms remain unconfirmed.</p></details>
+<footer>Hackday 2.0 &nbsp; / &nbsp; Qwen 2.0 &nbsp; / &nbsp; Separate from SECOM and manual snapshots</footer>
+</main><script src="cip.js"></script><script src="cip-local.js"></script><script src="trace.js"></script></html>

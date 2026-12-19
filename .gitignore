@@ -1,0 +1,14 @@
+# Local-only research material and generated previews
+cip-local.js
+meta_data*.json
+*.h5
+check-ui.html
+check-trace.html
+.deck/
+submission/
+*.pptx
+*.tsv
+node_modules/
+__pycache__/
+.env*
+

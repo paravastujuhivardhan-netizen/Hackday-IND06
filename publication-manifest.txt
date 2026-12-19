@@ -1,0 +1,36 @@
+Traceworks IND06 local publication package
+Created locally for review only
+
+Included source
+README.md
+PUBLICATION_PACKAGE_README.md
+LICENSE.md
+index.html
+trace.html
+app.js
+trace.js
+analysis.js
+snapshot.js
+controls.js
+motion.js
+cip.js
+prepare.py
+prepare-cip.cjs
+style.css
+part.svg
+analysis.test.js
+snapshot.test.js
+cip.test.js
+.gitignore
+
+Excluded data and generated artifacts
+data.js
+cip-local.js
+raw/
+submission/
+.deck/
+check-ui.html
+check-trace.html
+*.pptx
+
+No credentials or personal data found by the publication scan.

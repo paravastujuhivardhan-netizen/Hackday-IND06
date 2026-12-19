@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; img-src 'none'">
+<title>Traceworks · Local record explorer</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#5744da"/><path d="M6 11l10-5 10 5-10 5zM6 16l10 5 10-5M6 21l10 5 10-5" fill="none" stroke="white" stroke-width="2"/></svg>Traceworks</strong><span>Offline explorer</span><nav aria-label="Explore"><a href="#trace">Record</a><a href="#signals">Features</a><a href="#history">Chart</a></nav><small>No live feed</small></div></header>
+<main><div class="heading"><div><b id="mode">HISTORICAL / UCI SECOM</b><h1>Record explorer</h1></div>
+<label>Source row<select id="picker"></select></label></div>
+<section class="sources" aria-label="Data source">
+<div class="actions"><a class="part-link" href="trace.html" target="_blank" rel="noopener">CiP-DMD part trace &#8599;</a><button id="archive" aria-pressed="true">Historical SECOM</button><button id="manual" disabled aria-pressed="false">Manual snapshot</button><button id="clear" hidden>Clear import</button></div>
+<p id="origin"></p>
+<details id="importer"><summary>Review a local update</summary>
+<p>Choose an authorized, de-identified TW1 snapshot. Read the input schema in README.md first. Updates must include all prior rows unchanged. Session only. Reloading clears imports.</p>
+<label>Local TSV file <input id="file" type="file" accept=".tsv" autocomplete="off"></label>
+<p id="review" role="status"></p>
+<div class="actions"><button id="apply" disabled>Apply snapshot</button><button id="cancel">Cancel review</button></div></details></section>
+<p class="warning"><b id="limit">This historical dataset does not demonstrate cross-system traceability or prove root causes.</b> Import checks structure only. Labels, measurements and provenance have not been independently verified.</p>
+<div id="report"></div><div id="status" role="status"></div>
+<footer>Historical archive only · Michael McCann &amp; Adrian Johnston (2008). SECOM · doi:10.24432/C54305 · UCI Machine Learning Repository · CC BY 4.0 · see raw/LICENSE.md · Reformatted and summarized locally</footer></main>
+<script src="data.js"></script><script src="analysis.js"></script><script src="snapshot.js"></script><script src="app.js"></script><script src="motion.js"></script><script src="controls.js"></script></html>

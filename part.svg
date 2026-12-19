@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180">
+<defs>
+<linearGradient id="wall"><stop stop-color="#7666ea"/><stop offset=".16" stop-color="#e2e1ff"/><stop offset=".33" stop-color="#9993fa"/><stop offset=".6" stop-color="#4e42ac"/><stop offset=".85" stop-color="#292269"/><stop offset="1" stop-color="#938aff"/></linearGradient>
+<linearGradient id="top" x2=".9" y2=".45"><stop stop-color="white"/><stop offset="1" stop-color="#9388ff"/></linearGradient>
+<linearGradient id="inside"><stop stop-color="#27205b"/><stop offset=".6" stop-color="#4a42a2"/><stop offset="1" stop-color="#aaa2fe"/></linearGradient>
+<g id="ring" stroke="#e2deff" stroke-width=".8">
+<path fill="url(#wall)" d="M-65 0v31a65 25 0 0 0 130 0V0Z"/>
+<ellipse rx="65" ry="25" fill="url(#top)"/>
+<ellipse rx="40" ry="15" fill="url(#inside)"/>
+<ellipse rx="60" ry="22" fill="none"/>
+</g></defs>
+<g transform="translate(130 90) rotate(15)">
+<g fill="none" stroke="#b2adff" stroke-dasharray="4 4"><ellipse rx="100" ry="39" cy="36"/><ellipse rx="85" ry="33" cy="-42"/><path d="M0 -110V110M-140 0H140"/></g>
+<use href="#ring" y="10"/><use href="#ring" y="-49"/>
+</g></svg>
